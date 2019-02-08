@@ -1,10 +1,10 @@
-# 1	Single Device Provisioning Architecture
-For an automated way of onboarding devices we have developed an onboarding system which allows the devices to do the bear minimum to register themselves. This improves security, by giving the devices very limited permissions to the AWS services.   
+# 1	Single Device Onboarding Architecture
+For an automated way of onboarding devices we have developed an onboarding system which allows the devices to do the bare minimum to register themselves.
 
 For the purpose of fast testing we provide an example of all the parts of the AWS Device Provisioning. These Include:
-1.	Simple Serial Number Registrator to DynamoDB.
+1.	Serial Number Registrator for AWS DynamoDB.
 2.	Lambda Server Script for Checking incoming registrations and finishing them.
-3.	Our AWS IoT Device Provisioning program for usage with the UIC.
+3.	Our AWS IoT Device Provisioning program to be used with the UIC CA.
 
 An overview of the system can be seen in the following sequence diagram:
 
