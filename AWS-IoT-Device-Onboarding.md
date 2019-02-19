@@ -256,13 +256,13 @@ Follow the steps on the site for installing. Once installed log in with the nr1.
 7.	In the Rule query statement enter: SELECT * FROM "$aws/events/thing/+/created". 
 ![](https://github.com/sgetuic/AWS_CA/raw/AWS_Onboarding2/readme_images/Onboarding_wiki/image22.png)
 This will make our rule react whenever a new device in the IoT Core registry is created and an AWS event is sent to the stream. 
- ![](https://github.com/sgetuic/AWS_CA/raw/AWS_Onboarding2/readme_images/Onboarding_wiki/image23.png)
+
 8.	Press “Create Rule”
 
 ## 4.4	Create Thing Groups for the Lambda function
 1.	Go to AWS IoT Core
 2.	Go to Things Group Panel. 
- ![](https://github.com/sgetuic/AWS_CA/raw/AWS_Onboarding2/readme_images/Onboarding_wiki/image23.png)
+
 3.	Press On “Create”  
  ![](https://github.com/sgetuic/AWS_CA/raw/AWS_Onboarding2/readme_images/Onboarding_wiki/image24.png)
 4.	Select “Create Thing Group”
