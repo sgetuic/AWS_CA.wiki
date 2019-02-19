@@ -1,29 +1,29 @@
 #AWS IoT device onboarding Step-By-Step Guide
-Contents
-1	Single Device Provisioning Architecture	1
-2	Prerequisites	2
-3	Serial Number Registrator	2
-3.1	Creating A DynamoDB Table	3
-3.2	Serial Number Registrator User	3
-3.2.1	Creating AWS IAM Policy for the Registrator	4
-3.2.2	Creating a User for the Serial Number Registrator	4
-3.3	Compiling and Running Serial Number Registrator	6
-4	Lambda Registration Check	8
-4.1	Creating a Lambda function and a Role	8
-4.1.1	Creating a policy for the Role	8
-4.1.2	Creating a Role for the function	9
-4.1.3	Creating a Lambda function for the onboarding	10
-4.2	Enable Registry Events	12
-4.3	Create Lambda Trigger	13
-4.4	Create Thing Groups for the Lambda function	14
-4.5	Install AWS Extension for Visual Studio	15
-4.6	Upload Lambda function	16
-5	Device Onboarding Program	17
-5.1	A preliminary Onboarding User And Policy	17
-5.1.1	Creating a policy for the Onboarding user	18
-5.1.2	Creating a User for the Onboarding	19
-5.2	Add a Policy For Onboarded Devices in AWS IoT Core	21
-5.3	Compiling and running Device Onboarding	23
+## Contents
+* 1	Single Device Provisioning Architecture	
+* 2	Prerequisites	
+* 3	Serial Number Registrator	
+* 3.1	Creating A DynamoDB Table	
+* 3.2	Serial Number Registrator User	
+* 3.2.1	Creating AWS IAM Policy for the Registrator	
+* 3.2.2	Creating a User for the Serial Number Registrator	
+* 3.3	Compiling and Running Serial Number Registrator	
+* 4	Lambda Registration Check	
+* 4.1	Creating a Lambda function and a Role	
+* 4.1.1	Creating a policy for the Role	
+* 4.1.2	Creating a Role for the function	
+* 4.1.3	Creating a Lambda function for the onboarding	
+* 4.2	Enable Registry Events	
+* 4.3	Create Lambda Trigger	
+* 4.4	Create Thing Groups for the Lambda function	
+* 4.5	Install AWS Extension for Visual Studio	
+* 4.6	Upload Lambda function	
+* 5	Device Onboarding Program	
+* 5.1	A preliminary Onboarding User And Policy	
+* 5.1.1	Creating a policy for the Onboarding user	
+* 5.1.2	Creating a User for the Onboarding	
+* 5.2	Add a Policy For Onboarded Devices in AWS IoT Core
+* 5.3	Compiling and running Device Onboarding	
 
 
 # 1	Single Device Provisioning Architecture
