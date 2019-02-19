@@ -401,8 +401,10 @@ https://docs.aws.amazon.com/iot/latest/developerguide/iot-policies.html
 2.	Press “Build”.
 3.	This will open a notepad where you have to enter the Onboarding User Credentials. Make sure the name in [ ] fits the name you have used for the user.  
  ![](https://github.com/sgetuic/AWS_CA/raw/AWS_Onboarding2/readme_images/Onboarding_wiki/image39.png)
-a.	If you want to use a different User name for the onboarding you have to change it accordingly also in the “App.config” file for the Device Project.
+
+  Note: 	If you want to use a different User name for the onboarding you have to change it accordingly also in the “App.config” file for the Device Project.
   ![](https://github.com/sgetuic/AWS_CA/raw/AWS_Onboarding2/readme_images/Onboarding_wiki/image40.png)
+
 4.	Save and close the notpad after you enter your codes.
 5.	Once again right click on  “UIC.Communication.AWS.Onboarding.Device” and select “open Folder in File Explorer”.
  ![](https://github.com/sgetuic/AWS_CA/raw/AWS_Onboarding2/readme_images/Onboarding_wiki/image41.png)
