@@ -86,8 +86,7 @@ First we create a user Policy that will be used in the creation of the user itse
 
 ***
 
-
-``{    "Version": "2012-10-17",
+{    "Version": "2012-10-17",
     "Statement": [
         {
             "Sid": "VisualEditor0",
@@ -95,7 +94,7 @@ First we create a user Policy that will be used in the creation of the user itse
             "Action": "dynamodb:PutItem",
             "Resource": "arn:aws:dynamodb:eu-central-1:<AccountSpecificID>:table/DeviceSerialNumbers"      }]}
 
-``
+
 ***
 
 
@@ -156,6 +155,8 @@ A Lambda function will be used to finish the onboarding process. We create a fun
 4.	Select JSON and paste in the Following text into the text editor:
 
 
+***
+
 {    "Version": "2012-10-17",
     "Statement": [
         {   "Sid": "VisualEditor0",
@@ -176,6 +177,8 @@ A Lambda function will be used to finish the onboarding process. We create a fun
         }   
  ]}
 
+
+***
 
 
 5.	Change the “Resource” ARN for the Dynamodb table according to yours. (This can be found in the Table Overview in the AWS Dynamo Panel.)
@@ -235,8 +238,8 @@ You can download it from here: https://aws.amazon.com/cli/
 
 Follow the steps on the site for installing. Once installed log in with the nr1. and enable Thing events in the registry with Nr.2.
 
-1.	aws configure
-2.	aws iot update-event-configurations --cli-input-json '{ \"eventConfigurations\": { \"THING\": { \"Enabled\":true   }}}'
+1.	``aws configure
+2.	``aws iot update-event-configurations --cli-input-json '{ \"eventConfigurations\": { \"THING\": { \"Enabled\":true   }}}'
 
 
 
@@ -296,6 +299,8 @@ We use a preliminary User for onboarding with very limited permissions for the i
  ![](https://github.com/sgetuic/AWS_CA/raw/AWS_Onboarding2/readme_images/Onboarding_wiki/image30.png)
 3.	Select Json and copy paste the following text instead of existing one: 
 
+***
+
 {
     "Version": "2012-10-17",
     "Statement": [
@@ -313,6 +318,9 @@ We use a preliminary User for onboarding with very limited permissions for the i
         }
     ]
 }
+
+***
+
 4.	Press “Review Policy”  
  ![](https://github.com/sgetuic/AWS_CA/raw/AWS_Onboarding2/readme_images/Onboarding_wiki/image31.png)
 5.	Add a Name. We use “OnboardingUserPolicy”
@@ -351,6 +359,8 @@ Secure→ Policies
 5.	Press on “Advanced mode”
 6.	Now instead of existing text please enter the following:
 
+***
+
 {
   "Version": "2012-10-17",
   "Statement": [
@@ -376,6 +386,8 @@ Secure→ Policies
     }
   ]
 }	
+
+***
 
 Note: This Policy is tailored to our current UIC CA tests and the topics could be different for you. Please make sure the policy enables the onboarded devices to communicate with the necessary resources of your specific needs. Use this policy as an example only. More documentation about iot policies can be found here:
 
