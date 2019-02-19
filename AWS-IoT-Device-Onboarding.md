@@ -83,9 +83,11 @@ First we create a user Policy that will be used in the creation of the user itse
 3.	Now press on the “Create Policy” Button:  
 ![](https://github.com/sgetuic/AWS_CA/raw/AWS_Onboarding2/readme_images/Onboarding_wiki/image3.png)
 4.	Select JSON and paste in the Following text into the text editor:
------------------------- 
 
-{    "Version": "2012-10-17",
+***
+
+
+``{    "Version": "2012-10-17",
     "Statement": [
         {
             "Sid": "VisualEditor0",
@@ -93,7 +95,9 @@ First we create a user Policy that will be used in the creation of the user itse
             "Action": "dynamodb:PutItem",
             "Resource": "arn:aws:dynamodb:eu-central-1:<AccountSpecificID>:table/DeviceSerialNumbers"      }]}
 
---------------------------------------- 
+``
+***
+
 
 For the resource ARN please put your Table ARN.
 
